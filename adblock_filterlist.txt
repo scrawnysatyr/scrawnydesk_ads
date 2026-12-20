@@ -118,6 +118,9 @@ dark-manga.com##a[href*="darkmanga.phet168.com"]
 dark-manga.com##a[href*="slow289.com/register"]
 ||slow289.com^
 
+! --- Date: 2026-12-20 ---
+dark-manga.com##a[href*="lottovipgo.com/lotto888"]
+
 ! ==================== [ fin-manga.com ] ====================
 ! --- Date: 2026-09-23 ---
 fin-manga.com###sticky-bottom
@@ -342,6 +345,9 @@ go-manga.com##a[href*="v3.x-venus.one"]
 ||v3.x-venus.one^
 go-manga.com##a[href*="slow289.com/register"]
 ||slow289.com^
+
+! --- Date: 2026-12-20 ---
+go-manga.com##a[href*="lottovipgo.com/lotto888"]
 
 ! ==================== [ goseries4k.com ] ====================
 ! --- Date: 2026-11-22 ---
@@ -630,6 +636,9 @@ nano-manga.com##a[href*="nanomanga.phet168.com"]
 nano-manga.com##a[href*="cutt.ly/ufnance"]
 nano-manga.com##a[href*="cutt.ly/brazil9991"]
 nano-manga.com##a[href*="cutt.ly/panama88881"]
+
+! --- Date: 2026-12-20 ---
+nano-manga.com##a[href*="lottovipgo.com/lotto888"]
 
 ! ==================== [ oremanga.net ] ====================
 ! --- Date: 2026-09-23 ---
@@ -943,3 +952,8 @@ up-manga.com##a[href*="soft666.org/linkloke"]
 ||soft666.org^
 up-manga.com##a[href*="slow289.com/register"]
 ||slow289.com^
+
+! --- Date: 2026-12-20 ---
+up-manga.com##a[href*="lottovipgo.com/lotto888"]
+up-manga.com##a[href*="m.hvthai.com/th/register"]
+||m.hvthai.com^
